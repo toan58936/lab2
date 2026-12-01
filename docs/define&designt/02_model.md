@@ -3,7 +3,7 @@
 | Mục | Nội dung |
 | :--- | :--- |
 | **Name** | `model_builder` — VGG16 và ResNet-18 thích nghi cho CIFAR-10 |
-| **Created date** | `[điền ngày tạo]` |
+| **Created date** | `2026-11-01` |
 | **Updated date** | 2026-11-11 (hướng B, native torchvision) |
 | **Mục tiêu** | Dựng mô hình pre-trained sẵn sàng huấn luyện, hỗ trợ Feature Extraction (đóng băng backbone) và Fine-Tuning (mở khóa N khối cuối) |
 | **Bước đề bài** | Step 2, 3, 4 |
